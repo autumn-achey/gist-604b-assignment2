@@ -26,7 +26,7 @@
 - Performing Spatial Queries (https://www.qgistutorials.com/en/docs/3/performing_spatial_queries.html)
 - Working with Terrain Data (https://www.qgistutorials.com/en/docs/3/working_with_terrain.html)
 
-Skills Demonstrated
+## Skills Demonstrated
 - Map layouts
 - Layer projections (Coordinate reference systems)
 - Isolating specific attributes
@@ -36,5 +36,5 @@ Skills Demonstrated
 - Spatial queires
 - Creating contour maps
 
-Reflections
+## Reflections
 - The basic of QGIS are much easier to understand after these tutorials, especially find tools and other options the user would use all the time. Throughout this process, importing different types of data and configuring them as needed is much clearer. The biggest challenge throughout these tutorials was finding everything I needed within QGIS as the layout is different that ArcGIS Pro which I am more used to. I anticipate using these skills to make more complex maps.
