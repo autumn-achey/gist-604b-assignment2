@@ -1,8 +1,8 @@
 # Introduction to QGIS
 
-**Student:** [Autumn Achey]
+**Student:** Autumn Achey
 **Course:** GIST 604B – Open Source GIS
-**Module:** [M2 - Introduction to QGIS]
+**Module:** M2 - Introduction to QGIS
 **University of Arizona**
 
 ## Project Description
