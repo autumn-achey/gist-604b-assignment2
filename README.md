@@ -1,16 +1,20 @@
-# gist-604b-assignment2
-GIST 604B Assignment 2: QGIS Desktop GIS Projects
+# Introduction to QGIS
 
-Overview
+**Student:** [Autumn Achey]
+**Course:** GIST 604B – Open Source GIS
+**Module:** [M2 - Introduction to QGIS]
+**University of Arizona**
+
+## Project Description
 - This repository is a compilation of 10 different tutorials I completed in order to learn how to work in QGIS. This repository represents going from no experience with QGIS, to doing more and more complicated work within the program.
 - In these tutorials, a multitude of GIS skills were practiced including raster work, vector work, and joins.
 
-Software Environment
+## Tools and Technologies
 - QGIS 4.2.3
 - Windows 10
 - No plugins used
 
-Completed Tutorials
+## What I Did
 - Making a Map (http://qgistutorials.com/en/docs/3/making_a_map.html) 
 - Working with Projections (https://www.qgistutorials.com/en/docs/3/working_with_projections.html)
 - Working with Attributes (https://www.qgistutorials.com/en/docs/3/working_with_attributes.html)
