@@ -38,3 +38,7 @@
 
 ## Reflections
 - The basic of QGIS are much easier to understand after these tutorials, especially find tools and other options the user would use all the time. Throughout this process, importing different types of data and configuring them as needed is much clearer. The biggest challenge throughout these tutorials was finding everything I needed within QGIS as the layout is different that ArcGIS Pro which I am more used to. I anticipate using these skills to make more complex maps.
+
+## Repository Structure
+- Projects folder: includes all QGIS files for all tutorials completed
+- Outputs folder: includes screenshots of all outputs from completed tutorials
